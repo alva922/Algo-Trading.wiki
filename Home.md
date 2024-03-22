@@ -1,6 +1,9 @@
 Welcome to the Algo-Trading wiki!
 
-Financial Risk Management for Automated Trading and Investments in Stocks
+## Financial Risk Management for Automated Trading and Investments in Stocks
+
+![risktaken](https://github.com/alva922/Algo-Trading/assets/102867612/cd705821-0bde-4a63-b63b-88cb91bd9f67)
+
 
 [Risk analysis](https://www.linkedin.com/feed/update/urn:li:activity:7082063192964648960/?utm_source=share&utm_medium=member_desktop) is a process of assessing and evaluating potential risks and their impact on an organization, project, or decision-making.
 
