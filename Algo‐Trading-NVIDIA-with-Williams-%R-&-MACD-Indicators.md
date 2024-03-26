@@ -1,0 +1,7 @@
+[Algo-Trading NVIDIA with Williams %R & MACD Indicators](https://medium.com/@alexzap922/algo-trading-nvidia-with-williams-r-macd-indicators-a85dcd70c8cb)
+
+The focus of this article is still on the [NVIDIA](https://www.nvidia.com/en-us/) stock to ensure the most efficient execution of an algo-trading [strategy](https://github.com/Nikhil-Adithyan/Algorithmic-Trading-with-Python/blob/main/Advanced%20Strategies/Williams%25R_MACD.py) by examining the [Williams %R](https://www.investopedia.com/terms/w/williamsr.asp) &[MACD](https://www.investopedia.com/terms/m/macd.asp) technical indicators.
+[Williams %R](https://www.investopedia.com/terms/w/williamsr.asp) moves between zero and -100. A reading above -20 is overbought. A reading below -80 is oversold.
+When the [MACD](https://www.investopedia.com/terms/m/macd.asp) line crosses from below to above the signal line, the indicator is considered bullish (accompanied by positive histogram bars, indicating upward momentum). The further below the zero line the stronger the signal. When the MACD line crosses from above to below the signal line, the indicator is considered bearish (accompanied by negative histogram bars, suggesting downward momentum). The further above the zero line the stronger the signal.
+Let’s delve into the specifics of the algo-trading [workflow](https://github.com/Nikhil-Adithyan/Algorithmic-Trading-with-Python/tree/main/Advanced%20Strategies) in Python:
+Creating the working directory YOURPATH and importing libraries
